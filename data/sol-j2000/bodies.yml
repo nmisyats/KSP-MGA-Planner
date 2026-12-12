@@ -1,0 +1,922 @@
+# KSP bodies physical and orbital data converted from Sol Kopernicus configs
+# Source configs are kept outside the repository.
+# Units follow data/stock2/bodies.yml.
+
+- !!map
+  id:                 0
+  name:               Sun
+  radius:             695700000
+  mass:               1.9884098713264222e+30
+  stdGravParam:       132712440041939390000
+  soi:                .inf
+  color:              0xffff00
+
+- !!map
+  id:                 1
+  name:               Mercury
+  radius:             2439400
+  mass:               3.3010006367708975e+23
+  stdGravParam:       22031868550000
+  soi:                112409381.52984446
+  orbit:
+    semiMajorAxis:    57909081859.97428
+    eccentricity:     0.2056264110797241
+    inclination:      7.0064631630008085
+    argOfPeriapsis:   28.98861975116913
+    ascNodeLongitude: 48.39193279902154
+  meanAnomaly0:       0.21351908902312997
+  epoch:              0
+  orbiting:           0
+  color:              0x6d695f
+
+- !!map
+  id:                 2
+  name:               Venus
+  radius:             6051840
+  atmosphereAlt:      145000.0
+  mass:               4.867305814842006e+24
+  stdGravParam:       324858592000000
+  soi:                616275490.2746812
+  orbit:
+    semiMajorAxis:    108208607046.27557
+    eccentricity:     0.006783584260519895
+    inclination:      3.394864286107489
+    argOfPeriapsis:   54.40987445502214
+    ascNodeLongitude: 76.81713587018103
+  meanAnomaly0:       3.082647890515034
+  epoch:              0
+  orbiting:           0
+  color:              0xddd8c3
+
+- !!map
+  id:                 3
+  name:               Earth
+  radius:             6371010
+  atmosphereAlt:      140000
+  mass:               5.9721683987249e+24
+  stdGravParam:       398600435436096
+  soi:                924648122.7962276
+  orbit:
+    semiMajorAxis:    149598086472.33154
+    eccentricity:     0.016725458516403675
+    inclination:      0.003585222404247593
+    argOfPeriapsis:   88.13625089765455
+    ascNodeLongitude: 13.46549169397265
+  meanAnomaly0:       6.263622257094402
+  epoch:              0
+  orbiting:           0
+  color:              0x3a759d
+
+- !!map
+  id:                 4
+  name:               Moon
+  radius:             1738000
+  mass:               7.345789170645306e+22
+  stdGravParam:       4902800066163.796
+  soi:                66010364.38563272
+  orbit:
+    semiMajorAxis:    383397753.9407505
+    eccentricity:     0.05554874558397821
+    inclination:      5.156695851592182
+    argOfPeriapsis:   284.4864400832248
+    ascNodeLongitude: 352.5773788808153
+  meanAnomaly0:       4.8353923710493945
+  epoch:              0
+  orbiting:           3
+  color:              0xb1adaa
+
+- !!map
+  id:                 5
+  name:               Ryugu
+  radius:             415
+  mass:               450000000000.00006
+  stdGravParam:       30.03435
+  soi:                10000000
+  orbit:
+    semiMajorAxis:    178188940588.25955
+    eccentricity:     0.19114462765182005
+    inclination:      5.871842954898158
+    argOfPeriapsis:   210.4301548709054
+    ascNodeLongitude: 252.1993794732502
+  meanAnomaly0:       0.7637605360007386
+  epoch:              0
+  orbiting:           0
+  color:              0x383839
+
+- !!map
+  id:                 6
+  name:               Eros
+  radius:             3020.37263
+  mass:               6687000000000000
+  stdGravParam:       446310.441
+  soi:                10000000
+  orbit:
+    semiMajorAxis:    218140756522.51505
+    eccentricity:     0.2228201346169002
+    inclination:      10.829830851912877
+    argOfPeriapsis:   178.1447879957926
+    ascNodeLongitude: 304.6933741375331
+  meanAnomaly0:       2.096889265902376
+  epoch:              0
+  orbiting:           0
+  color:              0x8a8276
+
+- !!map
+  id:                 7
+  name:               Mars
+  radius:             3375800
+  atmosphereAlt:      125000.0
+  mass:               6.416908682663215e+23
+  stdGravParam:       42828373620699.09
+  soi:                577227187.5156047
+  orbit:
+    semiMajorAxis:    227939084093.7713
+    eccentricity:     0.09337566897226163
+    inclination:      1.8517573036464552
+    argOfPeriapsis:   286.1546939259333
+    ascNodeLongitude: 49.7015389084216
+  meanAnomaly0:       0.012464511495653419
+  epoch:              0
+  orbiting:           0
+  color:              0x856854
+
+- !!map
+  id:                 8
+  name:               Phobos
+  radius:             8059.62563
+  mass:               10619160161956240
+  stdGravParam:       708754.6066894452
+  soi:                47000
+  orbit:
+    semiMajorAxis:    9378544.976392461
+    eccentricity:     0.015108989063044604
+    inclination:      1.7433775484199843
+    argOfPeriapsis:   115.6976657345096
+    ascNodeLongitude: 83.32435916324576
+  meanAnomaly0:       2.1339594220834983
+  epoch:              0
+  orbiting:           7
+  color:              0x4b4945
+
+- !!map
+  id:                 9
+  name:               Deimos
+  radius:             3733.98256
+  mass:               1440685861906164.5
+  stdGravParam:       96155.69648120314
+  soi:                45000
+  orbit:
+    semiMajorAxis:    23458953.10428892
+    eccentricity:     0.0002739096426992735
+    inclination:      1.8866847901716337
+    argOfPeriapsis:   241.798919508848
+    ascNodeLongitude: 81.37033105721393
+  meanAnomaly0:       0.21894964668555703
+  epoch:              0
+  orbiting:           7
+  color:              0x4c4946
+
+- !!map
+  id:                 10
+  name:               Vesta
+  radius:             262700
+  mass:               259027088523141020000
+  stdGravParam:       17288244969.3
+  soi:                39268926.081295416
+  orbit:
+    semiMajorAxis:    353275333459.6891
+    eccentricity:     0.08937766438777041
+    inclination:      7.1372080113114444
+    argOfPeriapsis:   149.0943569755611
+    ascNodeLongitude: 104.3707871265233
+  meanAnomaly0:       2.8037402433610588
+  epoch:              0
+  orbiting:           0
+  color:              0xa8a59d
+
+- !!map
+  id:                 11
+  name:               Ceres
+  radius:             473000
+  mass:               938413017095425900000
+  stdGravParam:       62632500000
+  soi:                77004197.83001924
+  orbit:
+    semiMajorAxis:    413960741225.8313
+    eccentricity:     0.0776567835744355
+    inclination:      10.596391004194539
+    argOfPeriapsis:   69.8118979708263
+    ascNodeLongitude: 81.37778914716726
+  meanAnomaly0:       2.415410251242984
+  epoch:              0
+  orbiting:           0
+  color:              0x575753
+
+- !!map
+  id:                 12
+  name:               Pallas
+  radius:             198589.69459
+  mass:               206050000000000030000
+  stdGravParam:       13752395150
+  soi:                42048156.35163222
+  orbit:
+    semiMajorAxis:    414534112613.47327
+    eccentricity:     0.23237423954959124
+    inclination:      34.849850029707454
+    argOfPeriapsis:   309.8650188291479
+    ascNodeLongitude: 173.7262613464496
+  meanAnomaly0:       2.2468308212955903
+  epoch:              0
+  orbiting:           0
+  color:              0x6d6d6b
+
+- !!map
+  id:                 13
+  name:               Ida
+  radius:             3337.10575
+  mass:               42000000000000000
+  stdGravParam:       2803206
+  soi:                10000000
+  orbit:
+    semiMajorAxis:    428094439755.8845
+    eccentricity:     0.04397171501372355
+    inclination:      1.1362093807184033
+    argOfPeriapsis:   107.8002673422333
+    ascNodeLongitude: 326.1360668200514
+  meanAnomaly0:       3.561585289147729
+  epoch:              0
+  orbiting:           0
+  color:              0x81
+
+- !!map
+  id:                 14
+  name:               Dactyl
+  radius:             523.12148
+  mass:               3000000000000.0005
+  stdGravParam:       200.229
+  soi:                1833.280925474852
+  orbit:
+    semiMajorAxis:    83498.8
+    eccentricity:     0.13
+    inclination:      8.88
+    argOfPeriapsis:   220
+    ascNodeLongitude: 258.76
+  meanAnomaly0:       0.6856281620364444
+  epoch:              0
+  orbiting:           13
+  color:              0x807970
+
+- !!map
+  id:                 15
+  name:               Psyche
+  radius:             73027.33094
+  mass:               22900000000000004000
+  stdGravParam:       1528414700
+  soi:                18414665.104434304
+  orbit:
+    semiMajorAxis:    437151523524.0922
+    eccentricity:     0.13683200017828878
+    inclination:      3.093447916700473
+    argOfPeriapsis:   225.2074508337315
+    ascNodeLongitude: 151.0822225022865
+  meanAnomaly0:       0.8566195308933181
+  epoch:              0
+  orbiting:           0
+  color:              0x726f69
+
+- !!map
+  id:                 16
+  name:               Jupiter
+  radius:             66316000
+  atmosphereAlt:      1550000.0
+  mass:               1.8981246258034552e+27
+  stdGravParam:       126686531900000000
+  soi:                48205766418.0675
+  orbit:
+    semiMajorAxis:    778343793651.4404
+    eccentricity:     0.04832471317106279
+    inclination:      1.3048279272665066
+    argOfPeriapsis:   274.00170198072
+    ascNodeLongitude: 100.3930097175018
+  meanAnomaly0:       5.811743382793853
+  epoch:              0
+  orbiting:           0
+  color:              0xdabd8c
+
+- !!map
+  id:                 17
+  name:               Amalthea
+  radius:             50864.60499
+  mass:               2080000000000000300
+  stdGravParam:       138825440
+  soi:                430000
+  orbit:
+    semiMajorAxis:    181993297.0033881
+    eccentricity:     0.00329777680362021
+    inclination:      0.376248261114367
+    argOfPeriapsis:   356.0132219689764
+    ascNodeLongitude: 113.30276751256756
+  meanAnomaly0:       0.051234795318865434
+  epoch:              0
+  orbiting:           16
+  color:              0x605848
+
+- !!map
+  id:                 18
+  name:               Thebe
+  radius:             33237.81644
+  mass:               430000000000000060
+  stdGravParam:       28699490
+  soi:                170000
+  orbit:
+    semiMajorAxis:    222398652.88234115
+    eccentricity:     0.01755003085100262
+    inclination:      1.0680159773698197
+    argOfPeriapsis:   13.347767420393387
+    ascNodeLongitude: 147.30263727777168
+  meanAnomaly0:       0.13489244116715904
+  epoch:              0
+  orbiting:           16
+  color:              0x444039
+
+- !!map
+  id:                 19
+  name:               Io
+  radius:             1812227.81
+  mass:               8.929649601322094e+22
+  stdGravParam:       5959916033410.404
+  soi:                7840560.738825066
+  orbit:
+    semiMajorAxis:    422029924.29569966
+    eccentricity:     0.004176368530521748
+    inclination:      0.036502177086028056
+    argOfPeriapsis:   336.9959244052083
+    ascNodeLongitude: 338.7286471139643
+  meanAnomaly0:       4.16836823656338
+  epoch:              0
+  orbiting:           16
+  color:              0xd2cf99
+
+- !!map
+  id:                 20
+  name:               Europa
+  radius:             1560800
+  mass:               4.798613749641e+22
+  stdGravParam:       3202738774922.892
+  soi:                9727649.966762537
+  orbit:
+    semiMajorAxis:    671261140.8016664
+    eccentricity:     0.009362125840338516
+    inclination:      0.4588757861950322
+    argOfPeriapsis:   157.49422892999
+    ascNodeLongitude: 348.1890749491735
+  meanAnomaly0:       1.9713831375000166
+  epoch:              0
+  orbiting:           16
+  color:              0xddddba
+
+- !!map
+  id:                 21
+  name:               Ganymede
+  radius:             2624100
+  mass:               1.4814788746886034e+23
+  stdGravParam:       9887834453334.145
+  soi:                24354770.66101144
+  orbit:
+    semiMajorAxis:    1070620977.5439924
+    eccentricity:     0.0010781676342359267
+    inclination:      0.23664673195413588
+    argOfPeriapsis:   91.92152034728998
+    ascNodeLongitude: 335.9180210081989
+  meanAnomaly0:       5.459320252997225
+  epoch:              0
+  orbiting:           16
+  color:              0xbcb4a3
+
+- !!map
+  id:                 22
+  name:               Callisto
+  radius:             2409300
+  mass:               1.0756617714812444e+23
+  stdGravParam:       7179289361397.27
+  soi:                37689599.2538342
+  orbit:
+    semiMajorAxis:    1883133526.5952356
+    eccentricity:     0.007475411373910715
+    inclination:      0.17977585025336895
+    argOfPeriapsis:   335.2020212290419
+    ascNodeLongitude: 342.8037470896555
+  meanAnomaly0:       5.8108668398781385
+  epoch:              0
+  orbiting:           16
+  color:              0x787163
+
+- !!map
+  id:                 23
+  name:               Saturn
+  radius:             54363826
+  atmosphereAlt:      2000000.0
+  mass:               5.6831738906929933e+26
+  stdGravParam:       37931207498652240
+  soi:                54619692224.479645
+  orbit:
+    semiMajorAxis:    1428615096131.0217
+    eccentricity:     0.05379569610078873
+    inclination:      2.485866842728103
+    argOfPeriapsis:   336.7240499154383
+    ascNodeLongitude: 113.8795873644347
+  meanAnomaly0:       1.4011691447487087
+  epoch:              0
+  orbiting:           0
+  color:              0xc4b899
+
+- !!map
+  id:                 24
+  name:               Mimas
+  radius:             198200
+  mass:               37509911151731270000
+  stdGravParam:       2503524000
+  soi:                249676.7324205728
+  orbit:
+    semiMajorAxis:    186018456.13635162
+    eccentricity:     0.019680091824605506
+    inclination:      1.578685123045898
+    argOfPeriapsis:   182.5226396060415
+    ascNodeLongitude: 170.7176926755954
+  meanAnomaly0:       4.707981914682048
+  epoch:              0
+  orbiting:           23
+  color:              0xe6e8e9
+
+- !!map
+  id:                 25
+  name:               Enceladus
+  radius:             248600
+  mass:               108048097415848870000
+  stdGravParam:       7211454165.826
+  soi:                488581.8441271042
+  orbit:
+    semiMajorAxis:    238411309.22430965
+    eccentricity:     0.004869929354034073
+    inclination:      0.00884468133261446
+    argOfPeriapsis:   205.5754198966011
+    ascNodeLongitude: 169.5284968946284
+  meanAnomaly0:       0.21848874121168732
+  epoch:              0
+  orbiting:           23
+  color:              0x114118113
+
+- !!map
+  id:                 26
+  name:               Tethys
+  radius:             526300
+  mass:               617459176638898600000
+  stdGravParam:       41211077826.41
+  soi:                1213927.7642222266
+  orbit:
+    semiMajorAxis:    294975484.06244653
+    eccentricity:     0.0010295590351270657
+    inclination:      1.0920148495065893
+    argOfPeriapsis:   300.0850340880855
+    ascNodeLongitude: 170.3224530696568
+  meanAnomaly0:       6.173657284350473
+  epoch:              0
+  orbiting:           23
+  color:              0xfbf7f7
+
+- !!map
+  id:                 27
+  name:               Dione
+  radius:             561303
+  mass:               1.0954911599316785e+21
+  stdGravParam:       73116366487.32
+  soi:                1954776.5992016478
+  orbit:
+    semiMajorAxis:    377650408.0482569
+    eccentricity:     0.002244359643002204
+    inclination:      0.028389111120661555
+    argOfPeriapsis:   95.49704647383243
+    ascNodeLongitude: 169.4966378848193
+  meanAnomaly0:       5.149793328731027
+  epoch:              0
+  orbiting:           23
+  color:              0xdfe0dd
+
+- !!map
+  id:                 28
+  name:               Rhea
+  radius:             761173.545837
+  mass:               2.306496027351183e+21
+  stdGravParam:       153942464353.5
+  soi:                3675761.312178757
+  orbit:
+    semiMajorAxis:    527233012.83563113
+    eccentricity:     0.0010287704879139096
+    inclination:      0.32445080763186596
+    argOfPeriapsis:   118.2978276700037
+    ascNodeLongitude: 170.2248938761065
+  meanAnomaly0:       5.597085354885747
+  epoch:              0
+  orbiting:           23
+  color:              0xf4f2f0
+
+- !!map
+  id:                 29
+  name:               Titan
+  radius:             2573300
+  atmosphereAlt:      600000.0
+  mass:               1.3451395352321593e+23
+  stdGravParam:       8977864800000
+  soi:                43323444.38701462
+  orbit:
+    semiMajorAxis:    1221947143.1837277
+    eccentricity:     0.02879186881388379
+    inclination:      0.3316903250341052
+    argOfPeriapsis:   139.1380025049342
+    ascNodeLongitude: 169.5005786123568
+  meanAnomaly0:       0.6463943561788098
+  epoch:              0
+  orbiting:           23
+  color:              0x8f7d60
+
+- !!map
+  id:                 30
+  name:               Hyperion
+  radius:             94912.54425
+  mass:               5551000000000001000
+  stdGravParam:       370490393
+  soi:                1650000
+  orbit:
+    semiMajorAxis:    1481460568.7874002
+    eccentricity:     0.10236328053757193
+    inclination:      0.7118689288175454
+    argOfPeriapsis:   43.40733108148736
+    ascNodeLongitude: 168.9693373188651
+  meanAnomaly0:       2.60477934764753
+  epoch:              0
+  orbiting:           23
+  color:              0xb4b0a7
+
+- !!map
+  id:                 31
+  name:               Iapetus
+  radius:             702000
+  mass:               1.8056139026309878e+21
+  stdGravParam:       120512088703.3
+  soi:                22515093.330893304
+  orbit:
+    semiMajorAxis:    3561723267.4616966
+    eccentricity:     0.028359255488871523
+    inclination:      15.099547032268012
+    argOfPeriapsis:   221.4734471034741
+    ascNodeLongitude: 141.4815557207515
+  meanAnomaly0:       6.220288992592504
+  epoch:              0
+  orbiting:           23
+  color:              0xafb4b1
+
+- !!map
+  id:                 32
+  name:               Phoebe
+  radius:             93087.14294
+  mass:               8302300000000000000
+  stdGravParam:       554120408.9
+  soi:                9495813.17047845
+  orbit:
+    semiMajorAxis:    12932699012.348679
+    eccentricity:     0.16528481048703042
+    inclination:      150.75649634360366
+    argOfPeriapsis:   330.9575404367454
+    ascNodeLongitude: 247.2380697886828
+  meanAnomaly0:       4.135003744136687
+  epoch:              0
+  orbiting:           23
+  color:              0x515252
+
+- !!map
+  id:                 33
+  name:               Uranus
+  radius:             24702000
+  atmosphereAlt:      1400000.0
+  mass:               8.680987253013813e+25
+  stdGravParam:       5793951322279009
+  soi:                51857653172.6315
+  orbit:
+    semiMajorAxis:    2875991350626.15
+    eccentricity:     0.04746278576445213
+    inclination:      0.7733168782130385
+    argOfPeriapsis:   96.25324677001413
+    ascNodeLongitude: 73.97985519737271
+  meanAnomaly0:       5.11198073754171
+  epoch:              0
+  orbiting:           0
+  color:              0xa2c2c2
+
+- !!map
+  id:                 34
+  name:               Puck
+  radius:             70550.28545
+  mass:               1910000429258499300
+  stdGravParam:       127479158.65
+  soi:                300000
+  orbit:
+    semiMajorAxis:    86052425.64509769
+    eccentricity:     0.00017412205323346
+    inclination:      179.66813401787954
+    argOfPeriapsis:   13.077467450870405
+    ascNodeLongitude: 140.8502112535551
+  meanAnomaly0:       5.718295234268406
+  epoch:              0
+  orbiting:           33
+  color:              0x5b5a5a
+
+- !!map
+  id:                 35
+  name:               Miranda
+  radius:             230685.342015
+  mass:               64718650633506140000
+  stdGravParam:       4319516899.2321
+  soi:                459731.9707417089
+  orbit:
+    semiMajorAxis:    129873508.3244245
+    eccentricity:     0.0013650043100019184
+    inclination:      -175.5724189434523
+    argOfPeriapsis:   343.4319229683467
+    ascNodeLongitude: 168.240023561441
+  meanAnomaly0:       5.827453791898197
+  epoch:              0
+  orbiting:           33
+  color:              0xb5b6b8
+
+- !!map
+  id:                 36
+  name:               Ariel
+  radius:             572205.148009
+  mass:               1.2505198195721615e+21
+  stdGravParam:       83463444317.70477
+  soi:                2209626.798816212
+  orbit:
+    semiMajorAxis:    190945902.88248107
+    eccentricity:     0.001979738824610015
+    inclination:      179.96973362762444
+    argOfPeriapsis:   162.3780194625668
+    ascNodeLongitude: 167.6340195334174
+  meanAnomaly0:       6.187906396943225
+  epoch:              0
+  orbiting:           33
+  color:              0xbcbdbd
+
+- !!map
+  id:                 37
+  name:               Umbriel
+  radius:             576600
+  mass:               1.274940906835082e+21
+  stdGravParam:       85093380944.89388
+  soi:                3102044.829646906
+  orbit:
+    semiMajorAxis:    265998810.70105353
+    eccentricity:     0.003941921441915416
+    inclination:      179.9151754376659
+    argOfPeriapsis:   215.5485191755926
+    ascNodeLongitude: 167.584794914064
+  meanAnomaly0:       2.3553294336111894
+  epoch:              0
+  orbiting:           33
+  color:              0x898889
+
+- !!map
+  id:                 38
+  name:               Titania
+  radius:             774700
+  mass:               3.4002622053867046e+21
+  stdGravParam:       226943700374.1248
+  soi:                7532870.4614420915
+  orbit:
+    semiMajorAxis:    436297960.9446413
+    eccentricity:     0.0019963630761945335
+    inclination:      179.86031673340048
+    argOfPeriapsis:   197.8833239402043
+    ascNodeLongitude: 167.6893503124839
+  meanAnomaly0:       2.647457032611556
+  epoch:              0
+  orbiting:           33
+  color:              0x9f9d9a
+
+- !!map
+  id:                 39
+  name:               Oberon
+  radius:             756900
+  mass:               3.0763290570331317e+21
+  stdGravParam:       205323430253.5623
+  soi:                9679191.39637408
+  orbit:
+    semiMajorAxis:    583517130.1910931
+    eccentricity:     0.0011316902425716753
+    inclination:      179.85243405934912
+    argOfPeriapsis:   168.9283710444028
+    ascNodeLongitude: 167.7352287270116
+  meanAnomaly0:       0.8502392496281104
+  epoch:              0
+  orbiting:           33
+  color:              0x989693
+
+- !!map
+  id:                 40
+  name:               Neptune
+  radius:             24085000
+  atmosphereAlt:      1250000.0
+  mass:               1.0240923396370664e+26
+  stdGravParam:       6835099502439672
+  soi:                86807973802.53883
+  orbit:
+    semiMajorAxis:    4506364703415.005
+    eccentricity:     0.007996842897810068
+    inclination:      1.769848941875462
+    argOfPeriapsis:   262.5642732369856
+    ascNodeLongitude: 131.8523583815618
+  meanAnomaly0:       2.854436895585832
+  epoch:              0
+  orbiting:           0
+  color:              0x90b7c4
+
+- !!map
+  id:                 41
+  name:               Proteus
+  radius:             161442.79102
+  mass:               23249244426381795000
+  stdGravParam:       1551724320.75
+  soi:                1000000
+  orbit:
+    semiMajorAxis:    117674282.67254697
+    eccentricity:     0.00048555163415778
+    inclination:      0.5491723053842319
+    argOfPeriapsis:   127.10672322712715
+    ascNodeLongitude: 311.3584355464233
+  meanAnomaly0:       3.7114308350145664
+  epoch:              0
+  orbiting:           40
+  color:              0x585753
+
+- !!map
+  id:                 42
+  name:               Triton
+  radius:             1353400
+  atmosphereAlt:      110000.0
+  mass:               2.138948115495309e+22
+  stdGravParam:       1427598140725.034
+  soi:                11964283.145856252
+  orbit:
+    semiMajorAxis:    354766194.5533973
+    eccentricity:     0.000022364549769683975
+    inclination:      156.82568428542862
+    argOfPeriapsis:   256.8402392589629
+    ascNodeLongitude: 203.4398801687097
+  meanAnomaly0:       0.2711761358818139
+  epoch:              0
+  orbiting:           40
+  color:              0xedebe5
+
+- !!map
+  id:                 43
+  name:               Nereid
+  radius:             138269.68449
+  mass:               35698839828895916000
+  stdGravParam:       2382647666.7
+  soi:                14403820.216282796
+  orbit:
+    semiMajorAxis:    5515078496.067815
+    eccentricity:     0.7508304350381406
+    inclination:      28.363213687138206
+    argOfPeriapsis:   291.9713401089532
+    ascNodeLongitude: 323.3715719997879
+  meanAnomaly0:       5.709807799587683
+  epoch:              0
+  orbiting:           40
+  color:              0x868683
+
+- !!map
+  id:                 44
+  name:               Pluto
+  radius:             1187000
+  atmosphereAlt:      110000.0
+  mass:               1.3029288730816338e+22
+  stdGravParam:       869613817760.8748
+  soi:                3154137814.9362583
+  orbit:
+    semiMajorAxis:    5919905118589.132
+    eccentricity:     0.25005681149465486
+    inclination:      17.14018931008794
+    argOfPeriapsis:   116.4870558593453
+    ascNodeLongitude: 110.306360118044
+  meanAnomaly0:       5.255610323048703
+  epoch:              0
+  orbiting:           0
+  color:              0xc9baa2
+
+- !!map
+  id:                 45
+  name:               Charon
+  radius:             603500
+  mass:               1.586383423882476e+21
+  stdGravParam:       105879988860.1881
+  soi:                8440285.832677549
+  orbit:
+    semiMajorAxis:    19595762.733426083
+    eccentricity:     0.00016087158851876902
+    inclination:      0.08310147115828598
+    argOfPeriapsis:   172.6703501731835
+    ascNodeLongitude: 227.3887806942766
+  meanAnomaly0:       2.0978140503842084
+  epoch:              0
+  orbiting:           44
+  color:              0xababac
+
+- !!map
+  id:                 46
+  name:               Styx
+  radius:             3118.16103
+  mass:               515000000000000
+  stdGravParam:       34372.645
+  soi:                47198.50685236973
+  orbit:
+    semiMajorAxis:    43169165.29937419
+    eccentricity:     0.024753013324606467
+    inclination:      0.09087138817063141
+    argOfPeriapsis:   235.6240960079116
+    ascNodeLongitude: 227.4415004386737
+  meanAnomaly0:       1.425063622740858
+  epoch:              0
+  orbiting:           44
+  color:              0xeaeae9
+
+- !!map
+  id:                 47
+  name:               Nix
+  radius:             12546.20057
+  mass:               26000000000000004
+  stdGravParam:       1735318
+  soi:                258925.24741981536
+  orbit:
+    semiMajorAxis:    49334796.82739463
+    eccentricity:     0.015347675456306756
+    inclination:      0.09087138817063141
+    argOfPeriapsis:   90.30749842230932
+    ascNodeLongitude: 227.4362757879162
+  meanAnomaly0:       6.090765160127932
+  epoch:              0
+  orbiting:           44
+  color:              0xc7
+
+- !!map
+  id:                 48
+  name:               Kerberos
+  radius:             3003.16897
+  mass:               1100000000000000.1
+  stdGravParam:       73417.3
+  soi:                86312.19341271142
+  orbit:
+    semiMajorAxis:    58275144.95942183
+    eccentricity:     0.009885082250798403
+    inclination:      0.43018308513527365
+    argOfPeriapsis:   115.5343308732345
+    ascNodeLongitude: 227.7818122293599
+  meanAnomaly0:       0.5895364175117431
+  epoch:              0
+  orbiting:           44
+  color:              0xeaeae9
+
+- !!map
+  id:                 49
+  name:               Hydra
+  radius:             9911.8555
+  mass:               30100000000000004
+  stdGravParam:       2008964.3
+  soi:                362730.72496848146
+  orbit:
+    semiMajorAxis:    65181751.90750335
+    eccentricity:     0.008565292831581688
+    inclination:      0.2894312749932096
+    argOfPeriapsis:   90.19755581690535
+    ascNodeLongitude: 227.1758977128412
+  meanAnomaly0:       5.95870366969958
+  epoch:              0
+  orbiting:           44
+  color:              0xeaeae9
+
+- !!map
+  id:                 50
+  name:               Arrokoth
+  radius:             3612.02669
+  mass:               748500000000000
+  stdGravParam:       49957.1355
+  soi:                10000000
+  orbit:
+    semiMajorAxis:    6627381459600.103
+    eccentricity:     0.038855478225981094
+    inclination:      2.4498013389552207
+    argOfPeriapsis:   189.4555135571149
+    ascNodeLongitude: 159.201284590348
+  meanAnomaly0:       4.853358068085271
+  epoch:              1577836800
+  orbiting:           0
+  color:              0x50463e
